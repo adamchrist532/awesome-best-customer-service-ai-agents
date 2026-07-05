@@ -44,6 +44,7 @@ The table below lists 50 tools that meet the above criteria.  Descriptions focus
 | **Tidio (Lyro)** | SMBs and e‑commerce | Lyro AI agent, multichannel inbox, e‑commerce integrations | Web chat, Messenger, Instagram, WhatsApp | [tidio.com](https://www.tidio.com) | Unifies chat and social in one inbox |
 | **Chatfuel** | Meta‑focused messaging | No‑code bot builder, flows, broadcast campaigns | Facebook Messenger, WhatsApp, Instagram | [chatfuel.com](https://chatfuel.com) | Specialises in Meta platforms |
 | **Balto** | Real‑time call guidance | AI coaching, script adherence, call quality feedback | Voice | [balto.ai](https://www.balto.ai) | Voice‑only; guides human agents |
+| **Hermes** | Agencies running voice AI for clients | AI voice agents for inbound/outbound calls, built‑in CRM, campaign automation, white‑label workspaces | Voice (phone) | [buildwithhermes.com](https://buildwithhermes.com) | Platform for agencies deploying voice agents under their own brand |
 | **HappyFox Assist AI** | Internal IT/HR support | Ticket deflection, knowledge base integration, analytics | Web portal, chat | [happyfox.com](https://www.happyfox.com) | Tailored for internal teams |
 | **Freddy AI (Freshworks)** | Businesses using Freshdesk | AI agent, agent assist, sentiment analysis | Email, chat, social | [freshworks.com](https://www.freshworks.com) | Native to Freshdesk ecosystem |
 | **Kustomer IQ** | CRM‑centric support | AI chats, sentiment routing, knowledge suggestions | Chat, email | [kustomer.com](https://www.kustomer.com) | Deeply integrated with Kustomer CRM |
@@ -114,7 +115,7 @@ Heavy‑duty platforms for large or regulated organisations:
 
 Specialists in voice or telephony scenarios:
 
-- **Balto**, **Replicant AI**, **Talkdesk Autopilot**, **Dialpad AI**, **Omilia**, **Twilio Autopilot**, **Google Contact Center AI**, **Amelia**
+, **Hermes**
 
 ### Helpdesk‑native AI
 
