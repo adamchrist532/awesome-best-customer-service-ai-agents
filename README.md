@@ -60,6 +60,7 @@ The table below lists 50 tools that meet the above criteria.  Descriptions focus
 | **Google Contact Center AI** | Cloud contact centres | Dialogflow CX bots, Agent Assist, insights | Voice, chat | [cloud.google.com](https://cloud.google.com/contact-center-ai) | Built on Google Cloud; strong NLP |
 | **Amazon Lex** | Developers building bots | Speech and text natural language understanding | Voice, chat | [aws.amazon.com/lex](https://aws.amazon.com/lex) | Requires AWS; pay‑as‑you‑go |
 | **Replicant AI** | Outsourced voice automation | Voice AI agents, call resolution, escalation | Voice | [replicant.ai](https://www.replicant.ai) | AI voice agents for call centres |
+| **Workforce Wave** | Small and mid‑sized businesses | AI voice receptionist, 24/7 call answering, appointment booking, lead capture | Voice | [workforcewave.com](https://www.workforcewave.com) | AI phone answering for businesses that miss calls after hours |
 | **Talkdesk Autopilot** | Contact centre automation | AI voice and chat bots, agent assist | Voice, chat | [talkdesk.com](https://www.talkdesk.com) | Part of Talkdesk CX platform |
 | **Dialpad AI Contact Center** | Cloud telephony users | Real‑time transcription, sentiment, call routing | Voice, video | [dialpad.com](https://www.dialpad.com) | Built into Dialpad platform |
 | **Omilia** | High‑fidelity voice bots | Voice biometrics, NLU, conversational IVR | Voice | [omilia.com](https://www.omilia.com) | Specialises in voice AI for banks and airlines |
